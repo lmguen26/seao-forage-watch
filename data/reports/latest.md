@@ -1,8 +1,8 @@
 # Veille SEAO — demandes actives en forage et eaux souterraines
 
-Généré le 2026-11-29 19:13 UTC
+Généré le 2026-12-01 00:03 UTC
 
-**20 demande(s) active(s) pertinente(s)**
+**18 demande(s) active(s) pertinente(s)**
 
 ## Forage de puits et essais de pompage - Mise en oeuvre d'un troisième puits au site Doncaster
 
@@ -39,7 +39,7 @@ Généré le 2026-11-29 19:13 UTC
 ## Plot-Scale Research Combine and Plot-Scale Research Seeder for Forage and Small-Seed Crops
 
 - **Événement :** mise a jour
-- **OCID / release :** `ocds-ec9k95-20177136` / `20261119160022`
+- **OCID / release :** `ocds-ec9k95-20177136` / `20261123225937`
 - **Organisme :** Université McGill
 - **Statut / date :** active / 2026-10-16 15:35:07
 - **Score :** 5 — mot-clé:forage (+5)
@@ -87,7 +87,7 @@ Généré le 2026-11-29 19:13 UTC
 ## Services professionnels en architecture - Mise à niveau des installations de captage d'eau brute à des îlets (PSP185198)
 
 - **Événement :** mise a jour
-- **OCID / release :** `ocds-ec9k95-20182563` / `20261120195610`
+- **OCID / release :** `ocds-ec9k95-20182563` / `20261125171649`
 - **Organisme :** Ville de Québec
 - **Statut / date :** active / 2026-11-12 10:14:54
 - **Score :** 4 — mot-clé:captage d'eau (+4)
@@ -95,7 +95,7 @@ Généré le 2026-11-29 19:13 UTC
 ## Services professionnels - Mise à niveau des installations de captage d'eau brute à des Îlets
 
 - **Événement :** mise a jour
-- **OCID / release :** `ocds-ec9k95-20177224` / `20261120135129`
+- **OCID / release :** `ocds-ec9k95-20177224` / `20261127160249`
 - **Organisme :** Ville de Québec
 - **Statut / date :** active / 2026-10-22 09:23:40
 - **Score :** 4 — mot-clé:captage d'eau (+4)
@@ -106,14 +106,6 @@ Généré le 2026-11-29 19:13 UTC
 - **OCID / release :** `ocds-ec9k95-20184283` / `20261118170914`
 - **Organisme :** Ville de Saint-Basile-le-Grand.
 - **Statut / date :** active / 2026-11-18 12:09:14
-- **Score :** 3 — UNSPSC:83101500 (+3)
-
-## Nettoyage de puisards 2027-2030
-
-- **Événement :** nouvel avis
-- **OCID / release :** `ocds-ec9k95-20183166` / `20261112194713`
-- **Organisme :** Ville de Trois-Rivières
-- **Statut / date :** active / 2026-11-12 14:47:13
 - **Score :** 3 — UNSPSC:83101500 (+3)
 
 ## Travaux de nettoyage des conduites d'égout au mètre linéaire
@@ -134,19 +126,11 @@ Généré le 2026-11-29 19:13 UTC
 
 ## Service de nettoyage et d'inspection télévisée des conduites d'égouts incluant le transport et la disposition des résidus - Multi arrondissements
 
-- **Événement :** mise a jour
-- **OCID / release :** `ocds-ec9k95-20169610` / `20261113210902`
+- **Événement :** nouvel avis
+- **OCID / release :** `ocds-ec9k95-20169610` / `20260909145204`
 - **Organisme :** Ville de Montréal - Service de l'approvisionnement
 - **Statut / date :** active / 2026-09-09 10:52:04
 - **Score :** 3 — UNSPSC:83101500 (+3)
-
-## Services professionnels – produire le rapport technique en hydrogéologie - Projet 26-GAI002– Ajout d’un Système de traitement d'eau potable à l’Hôtel de Ville – Municipalité de Val-des-Monts
-
-- **Événement :** mise a jour
-- **OCID / release :** `ocds-ec9k95-20164753` / `20260902140116`
-- **Organisme :** Municipalité  de Val-des-Monts
-- **Statut / date :** active / 2026-08-14 16:18:20
-- **Score :** 3 — mot-clé:hydrogéologie (+3)
 
 ## Nettoyage de conduites d’égout sanitaire
 
