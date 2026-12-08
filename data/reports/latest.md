@@ -1,6 +1,6 @@
 # Veille SEAO — demandes actives en forage et eaux souterraines
 
-Généré le 2026-12-06 19:16 UTC
+Généré le 2026-12-08 00:29 UTC
 
 **18 demande(s) active(s) pertinente(s)**
 
@@ -36,10 +36,26 @@ Généré le 2026-12-06 19:16 UTC
 - **Statut / date :** active / 2026-08-18 10:43:39
 - **Score :** 12 — mot-clé:forage (+5), mot-clé:forage de puits (+7)
 
+## Achat d’un pont élévateur avec système d’alignement pour le CFP de l’Estuaire – Pavillon des Rives de Baie-Comeau
+
+- **Événement :** nouvel avis
+- **OCID / release :** `ocds-ec9k95-20187629` / `20261202184501`
+- **Organisme :** Centre de services scolaire de l'Estuaire
+- **Statut / date :** active / 2026-12-02 13:45:00
+- **Score :** 5 — mot-clé:forage (+5)
+
+## 4104-26-AP01 - Acquisition de produits et équipements de forages géotechniques pour la direction de la géotechnique et de la géologie
+
+- **Événement :** nouvel avis
+- **OCID / release :** `ocds-ec9k95-20187213` / `20261202183232`
+- **Organisme :** Ministère des Transports et de la Mobilité durable (Direction générale de la gestion contractuelle)
+- **Statut / date :** active / 2026-12-01 11:46:45
+- **Score :** 5 — mot-clé:forage (+5)
+
 ## Plot-Scale Research Combine and Plot-Scale Research Seeder for Forage and Small-Seed Crops
 
 - **Événement :** mise a jour
-- **OCID / release :** `ocds-ec9k95-20177136` / `20261123225937`
+- **OCID / release :** `ocds-ec9k95-20177136` / `20261130172119`
 - **Organisme :** Université McGill
 - **Statut / date :** active / 2026-10-16 15:35:07
 - **Score :** 5 — mot-clé:forage (+5)
@@ -50,6 +66,14 @@ Généré le 2026-12-06 19:16 UTC
 - **OCID / release :** `ocds-ec9k95-20171844` / `20260918155150`
 - **Organisme :** Centre de services scolaire de la région de Sherbrooke.
 - **Statut / date :** active / 2026-09-18 11:51:50
+- **Score :** 5 — mot-clé:forage (+5)
+
+## 4174-25-PK01 Fournir les services d'une foreuse et son équipe en vue d'exécuter des forages et des sondages sur l'ensemble du territoire de la province de Québec (Direction générale du laboratoire des chaussées).
+
+- **Événement :** nouvel avis
+- **OCID / release :** `ocds-ec9k95-20170053` / `20260910135911`
+- **Organisme :** Ministère des Transports et de la Mobilité durable (Direction générale de la gestion contractuelle)
+- **Statut / date :** active / 2026-09-10 09:59:11
 - **Score :** 5 — mot-clé:forage (+5)
 
 ## Forage et construction des puits de captage P-2B et P-3 - Services d'un puisatier spécialisé
@@ -99,30 +123,6 @@ Généré le 2026-12-06 19:16 UTC
 - **Organisme :** Ville de Québec
 - **Statut / date :** active / 2026-10-22 09:23:40
 - **Score :** 4 — mot-clé:captage d'eau (+4)
-
-## Nettoyage de regards, de puisards et de divers éléments – Années 2027 à 2028 avec options 2029-2030
-
-- **Événement :** nouvel avis
-- **OCID / release :** `ocds-ec9k95-20184283` / `20261118170914`
-- **Organisme :** Ville de Saint-Basile-le-Grand.
-- **Statut / date :** active / 2026-11-18 12:09:14
-- **Score :** 3 — UNSPSC:83101500 (+3)
-
-## Travaux de nettoyage des conduites d'égout au mètre linéaire
-
-- **Événement :** mise a jour
-- **OCID / release :** `ocds-ec9k95-20176616` / `20261116210728`
-- **Organisme :** Ville de Shawinigan
-- **Statut / date :** active / 2026-10-14 17:27:47
-- **Score :** 3 — UNSPSC:83101500 (+3)
-
-## Dépannage des sites de régulation et de mesure sur le réseau d'eau potable
-
-- **Événement :** mise a jour
-- **OCID / release :** `ocds-ec9k95-20172263` / `20261119150155`
-- **Organisme :** Ville de Montréal - Service de l'approvisionnement
-- **Statut / date :** active / 2026-09-23 10:16:39
-- **Score :** 3 — UNSPSC:83101500 (+3)
 
 ## Service de nettoyage et d'inspection télévisée des conduites d'égouts incluant le transport et la disposition des résidus - Multi arrondissements
 
