@@ -1,8 +1,8 @@
 # Veille SEAO — demandes actives en forage et eaux souterraines
 
-Généré le 2026-12-14 02:28 UTC
+Généré le 2026-12-15 08:38 UTC
 
-**18 demande(s) active(s) pertinente(s)**
+**20 demande(s) active(s) pertinente(s)**
 
 ## Forage de puits et essais de pompage - Mise en oeuvre d'un troisième puits au site Doncaster
 
@@ -35,6 +35,14 @@ Généré le 2026-12-14 02:28 UTC
 - **Organisme :** Municipalité de Sainte-Anne-de-la-Pérade.
 - **Statut / date :** active / 2026-08-18 10:43:39
 - **Score :** 12 — mot-clé:forage (+5), mot-clé:forage de puits (+7)
+
+## Services Professionnels Relevés de biogaz et d'eau souterraine dans les anciens dépotoirs
+
+- **Événement :** nouvel avis
+- **OCID / release :** `ocds-ec9k95-20188065` / `20261209194827`
+- **Organisme :** Ville de Montréal - Service de l'approvisionnement
+- **Statut / date :** active / 2026-12-09 14:48:26
+- **Score :** 5 — mot-clé:eau souterraine (+5)
 
 ## Achat d’un pont élévateur avec système d’alignement pour le CFP de l’Estuaire – Pavillon des Rives de Baie-Comeau
 
@@ -111,7 +119,7 @@ Généré le 2026-12-14 02:28 UTC
 ## Services professionnels en architecture - Mise à niveau des installations de captage d'eau brute à des îlets (PSP185198)
 
 - **Événement :** mise a jour
-- **OCID / release :** `ocds-ec9k95-20182563` / `20261125171649`
+- **OCID / release :** `ocds-ec9k95-20182563` / `20261207161446`
 - **Organisme :** Ville de Québec
 - **Statut / date :** active / 2026-11-12 10:14:54
 - **Score :** 4 — mot-clé:captage d'eau (+4)
@@ -119,18 +127,26 @@ Généré le 2026-12-14 02:28 UTC
 ## Services professionnels - Mise à niveau des installations de captage d'eau brute à des Îlets
 
 - **Événement :** mise a jour
-- **OCID / release :** `ocds-ec9k95-20177224` / `20261127160249`
+- **OCID / release :** `ocds-ec9k95-20177224` / `20261207161720`
 - **Organisme :** Ville de Québec
 - **Statut / date :** active / 2026-10-22 09:23:40
 - **Score :** 4 — mot-clé:captage d'eau (+4)
 
-## Service de nettoyage et d'inspection télévisée des conduites d'égouts incluant le transport et la disposition des résidus - Multi arrondissements
+## Nettoyage de regards, de puisards et de divers éléments – Années 2027 à 2028 avec options 2029-2030
 
-- **Événement :** nouvel avis
-- **OCID / release :** `ocds-ec9k95-20169610` / `20260909145204`
-- **Organisme :** Ville de Montréal - Service de l'approvisionnement
-- **Statut / date :** active / 2026-09-09 10:52:04
+- **Événement :** mise a jour
+- **OCID / release :** `ocds-ec9k95-20184283` / `20261207152126`
+- **Organisme :** Ville de Saint-Basile-le-Grand.
+- **Statut / date :** active / 2026-11-18 12:09:14
 - **Score :** 3 — UNSPSC:83101500 (+3)
+
+## Services professionnels – produire le rapport technique en hydrogéologie - Projet 26-GAI002– Ajout d’un Système de traitement d'eau potable à l’Hôtel de Ville – Municipalité de Val-des-Monts
+
+- **Événement :** mise a jour
+- **OCID / release :** `ocds-ec9k95-20164753` / `20260902140116`
+- **Organisme :** Municipalité  de Val-des-Monts
+- **Statut / date :** active / 2026-08-14 16:18:20
+- **Score :** 3 — mot-clé:hydrogéologie (+3)
 
 ## Nettoyage de conduites d’égout sanitaire
 
