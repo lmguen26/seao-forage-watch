@@ -1,8 +1,8 @@
 # Veille SEAO — demandes actives en forage et eaux souterraines
 
-Généré le 2026-12-20 16:07 UTC
+Généré le 2026-12-21 20:13 UTC
 
-**20 demande(s) active(s) pertinente(s)**
+**17 demande(s) active(s) pertinente(s)**
 
 ## Forage de puits et essais de pompage - Mise en oeuvre d'un troisième puits au site Doncaster
 
@@ -43,30 +43,6 @@ Généré le 2026-12-20 16:07 UTC
 - **Organisme :** Ville de Montréal - Service de l'approvisionnement
 - **Statut / date :** active / 2026-12-09 14:48:26
 - **Score :** 5 — mot-clé:eau souterraine (+5)
-
-## Achat d’un pont élévateur avec système d’alignement pour le CFP de l’Estuaire – Pavillon des Rives de Baie-Comeau
-
-- **Événement :** nouvel avis
-- **OCID / release :** `ocds-ec9k95-20187629` / `20261202184501`
-- **Organisme :** Centre de services scolaire de l'Estuaire
-- **Statut / date :** active / 2026-12-02 13:45:00
-- **Score :** 5 — mot-clé:forage (+5)
-
-## 4104-26-AP01 - Acquisition de produits et équipements de forages géotechniques pour la direction de la géotechnique et de la géologie
-
-- **Événement :** nouvel avis
-- **OCID / release :** `ocds-ec9k95-20187213` / `20261202183232`
-- **Organisme :** Ministère des Transports et de la Mobilité durable (Direction générale de la gestion contractuelle)
-- **Statut / date :** active / 2026-12-01 11:46:45
-- **Score :** 5 — mot-clé:forage (+5)
-
-## Plot-Scale Research Combine and Plot-Scale Research Seeder for Forage and Small-Seed Crops
-
-- **Événement :** mise a jour
-- **OCID / release :** `ocds-ec9k95-20177136` / `20261130172119`
-- **Organisme :** Université McGill
-- **Statut / date :** active / 2026-10-16 15:35:07
-- **Score :** 5 — mot-clé:forage (+5)
 
 ## Achat d'une foreuse hydraulique de surface, usagée
 
@@ -135,7 +111,7 @@ Généré le 2026-12-20 16:07 UTC
 ## Nettoyage de regards, de puisards et de divers éléments – Années 2027 à 2028 avec options 2029-2030
 
 - **Événement :** mise a jour
-- **OCID / release :** `ocds-ec9k95-20184283` / `20261207152126`
+- **OCID / release :** `ocds-ec9k95-20184283` / `20261214204851`
 - **Organisme :** Ville de Saint-Basile-le-Grand.
 - **Statut / date :** active / 2026-11-18 12:09:14
 - **Score :** 3 — UNSPSC:83101500 (+3)
